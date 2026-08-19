@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            color: beige;
+            padding: 15px;
+        }
+        .logo{
+            color: coral;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 40px;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+
+        }
+        .nav-links a{
+            text-decoration: none;
+            color: beige;
+
+        }
+        /* responsive */
+        @media (max-width:600px){
+            .navbar{
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Brand logo</div>
+        <ul class=" nav-links">
+            <li><a href="">HOME</a></li>
+            <li><a href="">ABOUT</a></li>
+            <li><a href="">SKILLS</a></li>
+            <li><a href="">PROJECTS</a></li>
+            <li><a href="">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    
+</body>
+</html>
